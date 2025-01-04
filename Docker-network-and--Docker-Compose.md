@@ -49,9 +49,7 @@ How to Use Docker Compose?
 
 Create a docker-compose.yml file: Define services, configurations, and dependencies.
 
-docker-compose.yml
-
-
+### docker-compose.yml
 #services defines all the different containers we will create.
 services:
  mysqldb: # This is the name of database service
@@ -74,7 +72,7 @@ services:
    depends_on:
       mysqldb:
         condition: service_healthy
-***
+
 
 
 
