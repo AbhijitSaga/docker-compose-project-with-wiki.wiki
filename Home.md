@@ -35,7 +35,7 @@ EXPOSE 8081
 ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
 
 
-# 6. docker command:
+# 6. docker build command:
 6.1 Create image Using Command:    docker build -t myimg:01  {dot}
 
  -t myimg:01 -> -t is used for tagging, which allows naming and versioning the image. myimg is the name of the image, and 01 is the version of the image.
@@ -46,8 +46,8 @@ ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
 
 6.4  change the docker image name using command->  docker tag {imageName:verionId or imageId }  { newImageName:versionId}
 
-# 
-7. Docker to use the specified image to create and start a new container using command: docker run -d --rm --name "abc" -p 8083:8080  <imageName:versionId or image Id>
+ # 7. docker run command:
+:- Docker to use the specified image to create and start a new container using command: docker run -d --rm --name "abc" -p 8083:8080  <imageName:versionId or image Id>
 
 -p 8083:8080 -> p is  persist for Port binding. The first 8083 is the port on the host machine that will be accessible outside the container. The second 8080 is the port that the Docker container will use internally.
 
