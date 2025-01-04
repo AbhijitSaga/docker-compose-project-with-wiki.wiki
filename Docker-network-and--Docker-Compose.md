@@ -27,3 +27,25 @@ ENV DB_HOST=mysqldb
 
 Example-> docker run -d --rm --name projectA --network mynet -p 8081:8080 myimg
 
+
+
+
+# 13. Docker Compose:-Docker Compose is a tool that simplifies running multi-container Docker applications. It uses a docker-compose.yml file to define and manage services (e.g., databases, web servers) together, enabling seamless communication and orchestration.
+### Why Use Docker Compose?
+* Simplifies multi-container setups: Runs multiple containers as a single application.
+* Centralized configuration: All services are defined in a single YAML file.
+* Automates networking: Creates a network for containers to communicate easily.
+* Portable and scalable: Easy to share and scale applications.
+### How It Works
+Parses the docker-compose.yml file.
+
+Pulls specified Docker images.
+
+Creates containers and a network.
+
+Manages state (e.g., restarts if configured).
+
+How to Use Docker Compose?
+
+Create a docker-compose.yml file: Define services, configurations, and dependencies.
+
