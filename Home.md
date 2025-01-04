@@ -144,7 +144,7 @@ docker push {imageName}:{imageId}
         variable:
          ENV DB_HOST=172.17.0.3
 
-* ### Setting Up the Database Connection URL in application.properties
+*  Setting Up the Database Connection URL in application.properties
 
 spring.datasource.url=jdbc:mysql://${DB_HOST:localhost}:3306/dockerLearnDatabase
 
