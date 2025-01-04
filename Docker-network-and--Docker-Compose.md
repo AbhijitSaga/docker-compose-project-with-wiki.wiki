@@ -53,11 +53,11 @@ Create a docker-compose.yml file: Define services, configurations, and dependenc
 
 
 **  Key docker compose Commands:**
-* Start services: docker-compose up -d
-* Stop services: docker-compose down
-* Stop services with remove volume and network : docker-compose down -v
-* View logs: docker-compose logs
-* Rebuild the Docker images before start: docker-compose up --build
+* Start services:-> docker-compose up -d
+* Stop services:-> docker-compose down
+* Stop services with remove volume and network:-> docker-compose down -v
+* View logs:-> docker-compose logs
+* Rebuild the Docker images before start:-> docker-compose up --build
 
 
 
