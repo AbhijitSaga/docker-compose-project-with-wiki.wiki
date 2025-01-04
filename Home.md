@@ -9,9 +9,9 @@
 * It can be easily shared
 * Makes deployment and development efficient.
 ### Key Features of Docker Containers:
-1. ** Isolation:** Containers run independently from each other and the host system, preventing conflicts.
-2.** Portability:** Once created, a container can be run anywhere—on different machines or cloud platforms.
+1. **Isolation:** Containers run independently from each other and the host system, preventing conflicts.
+2. **Portability:** Once created, a container can be run anywhere—on different machines or cloud platforms.
 3. **Efficiency:** Containers share the host operating system's kernel, making them faster and more lightweight compared to virtual machines.
-4.** Consistency:** Containers ensure that an application will behave the same way in any environment because it includes all the necessary dependencies.
+4. **Consistency:** Containers ensure that an application will behave the same way in any environment because it includes all the necessary dependencies.
 
 
