@@ -110,6 +110,11 @@ docker push {imageName}:{imageId}
 * command ->  docker run -d  --rm --name myvol -v  <absoluteFilePath>:/<directory name present in dockerfile>/<fileName WhatEver Project> -p 8081:8080  mydock:01
 * example command-> docker run -d  --rm --name myvol -v  C:\Projects\test\dockerDemoProject\dockerDemoProject\client_data.txt:/myapp/client_data.txt -p 8081:8080  mydock:01
 
+# 10. Dockerignore:
+ The .dockerignore file is used to specify which files and directories should be ignored when building a Docker image. This helps reduce the image size and prevents unnecessary files from being included.
+### To create it:
+* Create a file named .dockerignore in the root directory of your project (where your Dockerfile is located).
+* Add the paths of the files or directories you want to ignore
 
 
 
