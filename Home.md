@@ -119,11 +119,12 @@ docker push {imageName}:{imageId}
 
 
 # 11. Communication from/to Containers:
-    ###11.1 communication between docker container to Local host Database:
+
+  ###11.1 communication between docker container to Local host Database:
        To allow the project Docker container to connect to a local host database , you need to set an environment variable in the Dockerfile
      ENV DB_HOST=host.docker.internal
 
-* Setting Up the Database Connection URL in application.properties
+   * Setting Up the Database Connection URL in application.properties
 ### spring.datasource.url=jdbc:mysql://${DB_HOST:localhost}:3306/dockerLearnDatabase 
 * ${DB_HOST:localhost}->  It defaults to localhost, which works when running the  application locally (outside Docker).
 
