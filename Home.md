@@ -14,24 +14,26 @@ ii. **Portability:** Once created, a container can be run anywhere—on differen
 iii. **Efficiency:** Containers share the host operating system's kernel, making them faster and more lightweight compared to virtual machines.
 iv. **Consistency:** Containers ensure that an application will behave the same way in any environment because it includes all the necessary dependencies.
 
-4. Main components of Docker
+# 4. Main components of Docker
 * DockerFile - it is a simple text file that contains instructions for building docker image.
 * Docker Image - single file that includes everything needed to run a piece of software.
 * Docker Container - Instance of an Image
 * Docker Registry (Docker Hub)- it is a service that stores Docker images. It can be public or private.
-5. ## creating a Dockerfile for your project, the file should be named exactly Dockerfile (case-sensitive) and should contain instructions to define how to build the Docker image.
+# 5. creating a Dockerfile for your project, the file should be named exactly Dockerfile (case-sensitive) and should contain instructions to define how to build the Docker image.
+`#it's base image for dockerfile base image for building your custom image. `
 
-`
-#it's base image for dockerfile base image for building your custom image. 
 FROM openjdk:17
-# it create folder with name myapp in container
+
+`# it create folder with name myapp in container`
+
 WORKDIR /myapp
 
-
 COPY target/docker-demo-project.jar /myapp/docker-demo-project.jar
+
 EXPOSE 8081
+
 ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
-`
+
 
 
 
