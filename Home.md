@@ -119,7 +119,7 @@ docker push {imageName}:{imageId}
 
 
 # 11. Communication from/to Containers:
-     11.1 communication between docker container to Local host Database:
+    ###  11.1 communication between docker container to Local host Database:
        To allow the project Docker container to connect to a local host database , you need to set an environment variable in the Dockerfile
      ENV DB_HOST=host.docker.internal
 
