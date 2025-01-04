@@ -21,6 +21,18 @@ iv. **Consistency:** Containers ensure that an application will behave the same 
 * Docker Registry (Docker Hub)- it is a service that stores Docker images. It can be public or private.
 5. ## creating a Dockerfile for your project, the file should be named exactly Dockerfile (case-sensitive) and should contain instructions to define how to build the Docker image.
 
+`
+#it's base image for dockerfile base image for building your custom image. 
+FROM openjdk:17
+# it create folder with name myapp in container
+WORKDIR /myapp
+
+
+COPY target/docker-demo-project.jar /myapp/docker-demo-project.jar
+EXPOSE 8081
+ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
+`
+
 
 
 
