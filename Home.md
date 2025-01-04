@@ -139,9 +139,8 @@ docker push {imageName}:{imageId}
     
      Using command->  docker run -d --env MYSQL_ROOT_PASSWORD="root"  --env MYSQL_DATABASE="dockerLearnDatabase" --name mysqldb   MySQL
 
-    11.2.3: Set the IP address of the database container in the project’s database connection URL in place of localhost 
-   To get the IP address and other details of the container, use the following command: docker inspect <container_name>
+    11.2.3: Set the IP address of the database container in the project’s database connection URL in place of localhost To get the IP address and other details of the container, use the following command: docker inspect <container_name>
      Set the Environment Variable in the Dockerfile: Add the following line to the Dockerfile to set the database host IP address as an environment 
-         ### variable:
+   ###      variable:
          ENV DB_HOST=172.17.0.3
 
