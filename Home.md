@@ -9,9 +9,28 @@
 * It can be easily shared
 * Makes deployment and development efficient.
 ### Key Features of Docker Containers:
-1. **Isolation:** Containers run independently from each other and the host system, preventing conflicts.
-2. **Portability:** Once created, a container can be run anywhere—on different machines or cloud platforms.
-3. **Efficiency:** Containers share the host operating system's kernel, making them faster and more lightweight compared to virtual machines.
-4. **Consistency:** Containers ensure that an application will behave the same way in any environment because it includes all the necessary dependencies.
+i. **Isolation:** Containers run independently from each other and the host system, preventing conflicts.
+ii. **Portability:** Once created, a container can be run anywhere—on different machines or cloud platforms.
+iii. **Efficiency:** Containers share the host operating system's kernel, making them faster and more lightweight compared to virtual machines.
+iv. **Consistency:** Containers ensure that an application will behave the same way in any environment because it includes all the necessary dependencies.
+
+4. Main components of Docker
+* DockerFile - it is a simple text file that contains instructions for building docker image.
+* Docker Image - single file that includes everything needed to run a piece of software.
+* Docker Container - Instance of an Image
+* Docker Registry (Docker Hub)- it is a service that stores Docker images. It can be public or private.
+5. #creating a Dockerfile for your project, the file should be named exactly Dockerfile (case-sensitive) and should contain instructions to define how to build the Docker image.
+
+
+#it's base image for dockerfile base image for building your custom image. 
+FROM openjdk:17
+# it create folder with name myapp in container
+WORKDIR /myapp
+
+
+COPY target/docker-demo-project.jar /myapp/docker-demo-project.jar
+EXPOSE 8081
+ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
+
 
 
