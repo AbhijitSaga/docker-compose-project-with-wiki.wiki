@@ -46,7 +46,7 @@ ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
 
 6.4  change the docker image name using command->  docker tag {imageName:verionId or imageId }  { newImageName:versionId}
 
-
+# 
 7. Docker to use the specified image to create and start a new container using command: docker run -d --rm --name "abc" -p 8083:8080  <imageName:versionId or image Id>
 
 -p 8083:8080 -> p is  persist for Port binding. The first 8083 is the port on the host machine that will be accessible outside the container. The second 8080 is the port that the Docker container will use internally.
