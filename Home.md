@@ -35,6 +35,16 @@ EXPOSE 8081
 ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
 
 
+# 6. docker command:
+6.1 Create image Using Command:    docker build -t myimg:01  {dot}
+
+ -t myimg:01 -> -t is used for tagging, which allows naming and versioning the image. myimg is the name of the image, and 01 is the version of the image.
+
+6.2 delete the image using command- docker rmi <imageName:versinId or imageId>
+
+6.3. Print the  all image using command:   docker image ls or docker images
+
+6.4  change the docker image name using command->  docker tag {imageName:verionId or imageId }  { newImageName:versionId}
 
 
 
