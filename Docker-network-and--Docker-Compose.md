@@ -51,47 +51,13 @@ Create a docker-compose.yml file: Define services, configurations, and dependenc
 
 ### docker-compose.yml
 
-#services defines all the different containers we will create.
 
-services:
-
- mysqldb: # This is the name of database service
-
-   image: 'mysql:latest'  # this is image pull from docker hub and run
-
-   environment:  # user and password set in docker container database
-
-     - MYSQL_ROOT_PASSWORD=root
-
-     - MYSQL_DATABASE=dockerLearnDatabase
-
-   container_name: "mysqldb" # it is container name
-
-   healthcheck: # this will check the health of mysql services
-
-     test: ['CMD','mysqladmin','ping','-h','localhost']
-
-     timeout: 20s
-
-     retries: 10
-
-
- docker-my-project:  # services name of docker demo project
-
-   build: ./
-
-   container_name: my-spring-project
-
-   ports:
-
-     - "8081:8080"
-
-   depends_on:
-
-      mysqldb:
-
-        condition: service_healthy
-
+**  Key docker compose Commands:**
+* Start services: docker-compose up -d
+* Stop services: docker-compose down
+* Stop services with remove volume and network : docker-compose down -v
+* View logs: docker-compose logs
+* Rebuild the Docker images before start: docker-compose up --build
 
 
 
