@@ -120,7 +120,7 @@ docker push {imageName}:{imageId}
 
 # 11. Communication from/to Containers:
 
-  ###11.1 communication between docker container to Local host Database:
+###   11.1 communication between docker container to Local host Database:
        To allow the project Docker container to connect to a local host database , you need to set an environment variable in the Dockerfile
      ENV DB_HOST=host.docker.internal
 
@@ -129,10 +129,12 @@ docker push {imageName}:{imageId}
 * ${DB_HOST:localhost}->  It defaults to localhost, which works when running the  application locally (outside Docker).
 
 
-   ###11.2:  communication between docker containers:
+###    11.2:  communication between docker containers:
      11.2.1: Pulling the MySQL Image from Docker Hub:- The first step is to pull the official MySQL Docker image from Docker Hub. Docker Hub is    a 
       repository that stores Docker images, including official images like MySQL.  (  mysql command for download the image from local machine -> docker 
       pull mysql:latest)
 
      11.2.2: Running the MySQL Docker Container:- Once the image is pulled, you can run a container from the MySQL image. When running the container, you 
     need to set the MySQL root password and specify the name of the database to create inside the container.
+    
+     Using command->  docker run -d --env MYSQL_ROOT_PASSWORD="root"  --env MYSQL_DATABASE="dockerLearnDatabase" --name mysqldb   mysql
