@@ -144,3 +144,9 @@ docker push {imageName}:{imageId}
         variable:
          ENV DB_HOST=172.17.0.3
 
+* ### Setting Up the Database Connection URL in application.properties
+
+spring.datasource.url=jdbc:mysql://${DB_HOST:localhost}:3306/dockerLearnDatabase
+
+* Note- Data will remain intact in the database even if the database container is removed, as long as the database is backed by a persistent volume.
+
