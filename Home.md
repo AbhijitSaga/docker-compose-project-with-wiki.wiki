@@ -65,6 +65,25 @@ ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
 
 7.5: check log of container using command-> docker logs  <volumeName>
 
+# 8. Docker Hub is a cloud-based registry service provided by Docker Inc. It allows you to:
+* A central place to store your Docker images.
+* Public and private repositories are available.
+* Public images can be accessed by anyone, while private repositories are accessible only to authorized users.
+
+8.1  download the image  from repository using command: docker pull {imageName}:{versionId}
+
+* abhijitsagar/demo-docker:02 -> imageName:versionId
+
+* Example->  docker pull abhijitsagar/demo-docker:02
+
+8.2 upload a Docker image to a Docker Hub repository:
+
+docker push {imageName}:{imageId}
+
+* tagName and imageId both are same thing
+* The imageName should be the repository name you created on Docker Hub.
+* The tagName represents the version ID of the image.
+* Example->  docker push abhijitsagar/demo-docker:02   
 
 
 
