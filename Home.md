@@ -87,5 +87,31 @@ docker push {imageName}:{imageId}
 
 
 
+# 9. Docker volume is a persistent storage mechanism(permanent storage mechanism) that allows you to store and share data between containers or between the host and containers. Volumes are managed by Docker and are the preferred way to persist data generated or used by Docker containers.
+## Types of Docker Volumes 
+### 9.1:  Anonymous Volumes:
+* Created automatically without a name.
+* Tied to the container's lifecycle.
+* Can become unused ("dangling") when the container is removed.
+* commend-> docker run -d --rm -v /<workingDirectoryNameDefinedInDockerfile>/ --name <containerName> <imageNameOrImageID>
+* Example commend->  docker run -d --rm -v /myapp/  --name abcd -p 8012:8080 83e50503838d
+### 9.2: Named Volumes:
+* Explicitly created with a name.
+* Persist independently of container lifecycle.
+* Must be manually deleted if no longer needed.
+* command-> commend-> docker run -d --rm -v <volumeName>:/<workingDirectoryNameDefinedInDockerfile>/ --name <containerName> <imageNameOrImageID>
+* Example command->  docker run -d --rm -v myvolumeab:/myapp/  --name abcd -p 8012:8080 83e50503838d
+
+* In the above example, the -v flag (-v myvolumeab:/myapp/) creates or uses a Docker volume named myvolumeab, which is mapped to the /myapp/ directory * * inside the container. The /myapp/ directory corresponds to the working directory specified in the Dockerfile or defined within the project’s dockerfile configuration.
+### 9.3: Bind Mounts:
+* Maps a host directory to a container directory.
+* Useful for development.
+* Not managed by Docker (not a true volume).
+* command ->  docker run -d  --rm --name myvol -v  <absoluteFilePath>:/<directory name present in dockerfile>/<fileName WhatEver Project> -p 8081:8080  mydock:01
+* example command-> docker run -d  --rm --name myvol -v  C:\Projects\test\dockerDemoProject\dockerDemoProject\client_data.txt:/myapp/client_data.txt -p 8081:8080  mydock:01
+
+
+
+
 
 
