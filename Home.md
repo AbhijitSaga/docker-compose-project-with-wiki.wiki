@@ -47,6 +47,26 @@ ENTRYPOINT ["java", "-jar", "/myapp/docker-demo-project.jar"]
 6.4  change the docker image name using command->  docker tag {imageName:verionId or imageId }  { newImageName:versionId}
 
 
+7. Docker to use the specified image to create and start a new container using command:  docker run -d --rm --name "abc" -p 8083:8080  <imageName:versionId or image Id>
+
+-p 8083:8080 -> p is  persist for Port binding. The first 8083 is the port on the host machine that will be accessible outside the container. The second 8080 is the port that the Docker container will use internally.
+
+-d  -> Run a container in detached mode, it means start a container in the background, allowing your terminal to remain free for other tasks.
+
+–rm -> Once the container stops (for example, if the app exits or you stop it), Docker deletes the container
+
+7.1. Show the only running container using command-> docker ps 
+
+7.2. Show the all running and stop  docker container using command-> docker ps -a
+
+7.3. stop the Docker run container using commend: docker stop containerName
+
+7.4. Remove the container using command -> docker rm containerName
+
+7.5: check log of container using command-> docker logs  <volumeName>
+
+
+
 
 
 
